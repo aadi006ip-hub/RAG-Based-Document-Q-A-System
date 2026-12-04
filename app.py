@@ -252,7 +252,7 @@ def run_streamlit_app():
     import streamlit as st
 
     st.set_page_config(
-    page_title="Ragora",
+    page_title="Laxora",
     page_icon="📚",
     layout="centered"
     )
