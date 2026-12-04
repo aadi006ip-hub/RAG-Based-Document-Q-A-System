@@ -257,7 +257,7 @@ def run_streamlit_app():
     layout="centered"
     )
     st.image("assets/ragora-logo.svg", width=85)
-    st.title("Ragora")
+    st.title("Laxora")
     st.caption(
         "Intelligent Document Assistant | Upload. Retrieve. Discover."
     )
