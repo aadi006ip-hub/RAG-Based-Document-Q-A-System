@@ -1,8 +1,8 @@
 <div align="center">
 
-  <img src="assets/ragora-logo.svg" width="100" alt="Ragora Logo"/>
+  <img src="assets/ragora-logo.svg" width="100" alt="Laxora Logo"/>
 
-  <h1>Ragora</h1>
+  <h1>Laxora</h1>
 
   <h3>RAG-Based Intelligent Document Assistant</h3>
 
