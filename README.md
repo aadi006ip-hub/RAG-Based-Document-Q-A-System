@@ -278,7 +278,3 @@ M.Tech — Data Science, NIT Patna
 
 ---
 
-<div align="center">
-  <sub>If you find this project useful, consider giving the repository a star.</sub>
-</div>
-
