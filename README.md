@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/streamlit.webp" width="90" alt="Streamlit logo" />
+  <img src="streamlit.jpg" width="90" />
   <h1>RAG-Based Document Q&amp;A System</h1>
   <h3>Intelligent Document Assistant powered by Generative AI</h3>
   <p>Upload. Ask. Discover.</p>
