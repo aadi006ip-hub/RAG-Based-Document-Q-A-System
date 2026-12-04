@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="streamlit.jpg" width="90" />
+  <img src="streamlit.jpg" width="100" />
   <h1>RAG-Based Document Q&amp;A System</h1>
   <h3>Intelligent Document Assistant powered by Generative AI</h3>
   <p>Upload. Ask. Discover.</p>
