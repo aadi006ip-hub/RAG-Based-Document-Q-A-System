@@ -252,12 +252,12 @@ def run_streamlit_app():
     import streamlit as st
 
     st.set_page_config(
-    page_title="Laxora",
+    page_title="Lexora",
     page_icon="📚",
     layout="centered"
     )
     st.image("assets/ragora-logo.svg", width=85)
-    st.title("Laxora")
+    st.title("Lexora")
     st.caption(
         "Intelligent Document Assistant | Upload. Retrieve. Discover."
     )
