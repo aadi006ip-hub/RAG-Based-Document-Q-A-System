@@ -1,16 +1,30 @@
 <div align="center">
-  <img src="streamlit.jpg" width="100" />
-  <h1>RAG-Based Document Q&amp;A System</h1>
-  <h3>Intelligent Document Assistant powered by Generative AI</h3>
-  <p>Upload. Ask. Discover.</p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/LangChain-16A34A?style=flat&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Groq-GPT--OSS--120B-F97316?style=flat" alt="Groq" />
-  <img src="https://img.shields.io/badge/FAISS-Vector_Search-7061EC?style=flat" alt="FAISS" />
-  <img src="https://img.shields.io/badge/Hugging_Face-Embeddings-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/RAG-GenAI-0D9488?style=flat" alt="RAG" />
+
+  <img src="assets/ragora-logo.svg" width="100" alt="Ragora Logo"/>
+
+  <h1>Ragora</h1>
+
+  <h3>RAG-Based Intelligent Document Assistant</h3>
+
+  <p>Upload. Retrieve. Discover.</p>
+
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangChain-16A34A?style=flat&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Groq_LLM-F97316?style=flat"/>
+  <img src="https://img.shields.io/badge/FAISS-2563EB?style=flat"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white"/>
+
+  <br/><br/>
+
+  <a href="YOUR_STREAMLIT_URL">
+    <img src="https://img.shields.io/badge/Launch_Ragora-7C3AED?style=for-the-badge&logo=streamlit&logoColor=white"/>
+  </a>
+
 </div>
+
+<hr/>
 
 ---
 
