@@ -19,15 +19,22 @@ from langchain_groq import ChatGroq
 # 1. CONFIG
 # ======================================================================
 
-load_dotenv()  # reads .env file and loads GROQ_API_KEY into environment
+load_dotenv()
 
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+
+if not GROQ_API_KEY:
+    try:
+        import streamlit as st
+        GROQ_API_KEY = st.secrets.get("GROQ_API_KEY")
+    except FileNotFoundError:
+        GROQ_API_KEY = None
+
 if not GROQ_API_KEY:
     raise ValueError(
-        "GROQ_API_KEY not found. Create a .env file (see .env.example) "
-        "and add your free Groq API key from https://console.groq.com/keys"
+        "GROQ_API_KEY not found. "
+        "Configure your .env file or Streamlit Secrets."
     )
-
 # LLM settings — free models on Groq. Swap freely.
 # Options: "llama-3.3-70b-versatile", "llama-3.1-8b-instant", "gemma2-9b-it"
 GROQ_MODEL_NAME = "openai/gpt-oss-120b"
