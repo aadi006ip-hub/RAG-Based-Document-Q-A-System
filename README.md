@@ -2,7 +2,7 @@
 
   <img src="assets/ragora-logo.svg" width="100" alt="Laxora Logo"/>
 
-  <h1>Laxora</h1>
+  <h1>Lexora</h1>
 
   <h3>RAG-Based Intelligent Document Assistant</h3>
 
@@ -19,7 +19,7 @@
   <br/><br/>
 
   <a href="https://rag-based-document-q-a-systemgit-aoxa57gvwm9vba6grf4hmg.streamlit.app/">
-    <img src="https://img.shields.io/badge/Launch_Laxora-7C3AED?style=for-the-badge&logo=streamlit&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Launch_Lexora-7C3AED?style=for-the-badge&logo=streamlit&logoColor=white"/>
   </a>
 
 </div>
