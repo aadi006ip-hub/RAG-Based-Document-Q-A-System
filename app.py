@@ -303,7 +303,7 @@ def run_streamlit_app():
     st.header("Ask questions...")
 
     if not st.session_state.ingested:
-        st.info("Tell me, what you want to know from yoour document")
+        st.info("Tell me, what you want to know from your document !")
         return
 
     for role, text in st.session_state.chat_history:
